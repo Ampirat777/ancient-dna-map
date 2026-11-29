@@ -28,7 +28,12 @@ coordinates with "anonymized"; their find spots are **not published**. This
 map infers a likely country from indirect evidence in the published data, and
 pins the individual at the site of the published sample the evidence points
 to. Every hollow ring's card states the evidence used and how reliable that
-kind of evidence is.
+kind of evidence is, and a **Shared DNA** line gives the amounts behind it
+(from 23abc's table of total shared cM per pair, which starts at 9 cM): each
+link of a chain of close relatives, the published people of the same period
+sharing 20 cM or more (by country) where the placement rests on such links,
+and what the individual shares with its anchor, so the strength of each
+connection can be judged.
 
 | Evidence | Meaning | Right country in tests* | Site |
 |---|---|---|---|
