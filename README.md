@@ -274,6 +274,12 @@ their real locations replace anything shown here.
   derived reads fall on R-M198, a branch YFull dates after this man's
   lifetime, so he is placed at R-CTS5437, the deepest branch of that line
   that existed then.
+  For I7202 (Praha-Jinonice, Czechia, Early Bronze Age) AADR's automatic
+  call R-S42, deep below R-U152 > Z12222, passes the age check, but a hand
+  check of the authors' reads finds nothing to support it: P312 is derived
+  on 3 reads (a transversion), and below P312 there are only single C>T or
+  G>A reads, the damage pattern, scattered over unrelated branches, with no
+  read at all on the U152 > Z12222 line. He is placed at R-P312.
   For pcw110 (Corded Ware, Szczytna, Poland) ybyra gives only P-P226 (score
   16), but ArmandoR1b's manual check finds 2 reads for M269's equivalents
   and 1 for L23 genuine although they are transitions: he is placed at
