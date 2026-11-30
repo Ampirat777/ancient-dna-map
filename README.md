@@ -207,6 +207,10 @@ their real locations replace anything shown here.
     (tai001). Where FTDNA uses a second Reich lab number, the skeleton code
     decides: El Mirador I0584 is skeleton MIR11, FTDNA's I1274 "Mirador 11";
     Uelen I1524 is specimen Mos104, FTDNA's I7334 "Moscow 104".
+    Discover also places present-day genomes the ancient-sample list leaves
+    out; one such call is taken by hand: HG01777 (1000 Genomes, Spain) is
+    at R-FT300554 with his son HG01778 (not in AADR, so not on the map), as
+    ArmandoR1b found on Discover.
   - **Other codes.** The same individual often has several codes: the
     paper's (the map's own ID wherever the paper gives one), AADR's library
     IDs, other IDs in the paper's table, the codes later papers and AADR's
@@ -274,12 +278,20 @@ their real locations replace anything shown here.
   derived reads fall on R-M198, a branch YFull dates after this man's
   lifetime, so he is placed at R-CTS5437, the deepest branch of that line
   that existed then.
-  For I7202 (Praha-Jinonice, Czechia, Early Bronze Age) AADR's automatic
-  call R-S42, deep below R-U152 > Z12222, passes the age check, but a hand
-  check of the authors' reads finds nothing to support it: P312 is derived
-  on 3 reads (a transversion), and below P312 there are only single C>T or
-  G>A reads, the damage pattern, scattered over unrelated branches, with no
-  read at all on the U152 > Z12222 line. He is placed at R-P312.
+  For I7202 (Praha-Jinonice, Czechia, Early Bronze Age) a hand check of the
+  authors' reads, reviewed by ArmandoR1b, keeps AADR's R-S42: P312 is derived
+  on 3 reads (a transversion), and S42's A6297 is derived on one read, in
+  its middle, where the half-UDG treatment of these libraries leaves no
+  damage. The line between them (U152, L2, Z49, Z142, Z12222, FT38430,
+  BY1701, BY1542) has no reads either way, and A6297 recurs on other
+  branches, so the card says a single read could be coincidental. (The map
+  placed him at R-P312 until 2026-11-30.)
+  The Neanderthals' Y chromosome is an early modern human lineage that
+  entered them 200,000-300,000 years ago and is on neither the FTDNA nor
+  the YFull tree, so tree calls do not apply to them. Following
+  ArmandoR1b, Mandrin_1600, Mezmaiskaya2_final and Spy_final are shown as
+  *Early Human* and not placed on the tree (AADR's automatic P-P284 and F
+  are not used).
   For pcw110 (Corded Ware, Szczytna, Poland) ybyra gives only P-P226 (score
   16), but ArmandoR1b's manual check finds 2 reads for M269's equivalents
   and 1 for L23 genuine although they are transitions: he is placed at
