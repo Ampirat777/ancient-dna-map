@@ -419,7 +419,13 @@ their real locations replace anything shown here.
   except where they are AADR's with latitude and longitude swapped (Gyuris et
   al. 2025: I32779, I33733, I33844, which would sit in the Arctic or 330 km off)
   or point far from the site the paper names (McColl et al. 2026: Bulbjerg at
-  latitude 27, Dubrovsky near Bryansk); AADR's point stays. AADR's own points
+  latitude 27, Dubrovsky near Bryansk; Gyuris et al. 2025: Panovo-1, 160 km
+  south of Panovo; Lazaridis et al. 2025: Orlovka, Ekaterinovskiy Mys and
+  Kurmanaevka-3, 69-190 km off; Mattila et al. 2023: a Vasylivka in another
+  oblast); AADR's point stays, as it lies on the named place. Where the paper
+  is the one that is right, it stays: Claminforge (Sambreville, Olalde et al.
+  2026), Tanderup (McColl et al. 2026), and Holubice near Brno, whose
+  Langobard-period samples AADR labels with the Holubice near Prague. AADR's own points
   are corrected where they are far from the named site: Sharko et al. 2024's
   Koban and Alanic samples (Zayukovo-3, Klin-Yar III, Bratskiye 1-ye Kurgany;
   530-1,200 km off; pinned at the villages named, as the paper gives no
