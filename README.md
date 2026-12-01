@@ -415,6 +415,19 @@ their real locations replace anything shown here.
     pharaohs found in caches, who are pinned at their own tombs: Amenhotep
     III at WV22 (found in KV35) and Ramesses III at KV11 (found in the Deir
     el-Bahari royal cache).
+- **Coordinates that cannot be right.** A paper's coordinates replace AADR's,
+  except where they are AADR's with latitude and longitude swapped (Gyuris et
+  al. 2025: I32779, I33733, I33844, which would sit in the Arctic or 330 km off)
+  or point far from the site the paper names (McColl et al. 2026: Bulbjerg at
+  latitude 27, Dubrovsky near Bryansk); AADR's point stays. AADR's own points
+  are corrected where they are far from the named site: Sharko et al. 2024's
+  Koban and Alanic samples (Zayukovo-3, Klin-Yar III, Bratskiye 1-ye Kurgany;
+  530-1,200 km off; pinned at the villages named, as the paper gives no
+  coordinates) and "Nikolaevka-2 (Chelyabinsk)", where AADR merged three
+  sites: MJ-42 takes Järve et al. 2019's Chelyabinsk coordinates, and the
+  Poltavka men I0374 and I8745, whose site is Nikolaevka III on the Samara
+  River (Mathieson et al. 2015; FamilyTreeDNA Discover), are pinned on that
+  river at Bogatoye, the exact village being unknown (their cards say so).
 - **AADR rows: the publishing paper first.** Where the map has the
   publishing paper's own tables (Maróti et al. 2022, Gerber et al. 2024,
   Gnecchi-Ruscone et al. 2024, Mattila et al. 2023, McColl et al. 2026,
