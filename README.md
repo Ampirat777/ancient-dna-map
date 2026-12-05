@@ -677,7 +677,9 @@ their real locations replace anything shown here.
 - **Period and from/to:** filter by date, for example `3000 BCE` to `500 CE`.
 - **Second filter row:** *Country*, *Region*, *Culture / group*, *Paper*, *Y source* and
   *Date method* each open a list with a search box. Tick one or more values;
-  each shows how many samples it would give under your other filters.
+  each shows how many samples it would give under your other filters. When a
+  typed word matches more than one value, a *Select all* box at the top ticks
+  every match at once (type `beaker` to take all the Beaker groups).
   *Paper* lists each publication by its name, for example "Saag et al. 2025 ·
   North Pontic crossroads: Mobility in Ukraine from the Bronze Age to the
   early modern period · Science Advances"; type an author, a year, a word of
