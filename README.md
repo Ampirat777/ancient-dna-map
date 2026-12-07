@@ -15,151 +15,57 @@ sortable table shows every sample that matches your search.
 |---|---|---|
 | ● filled dot | 20,737 published individuals from the Allen Ancient DNA Resource (AADR v66) | the coordinates AADR records for the site, which are sometimes the nearest town; for 88 that AADR gives without coordinates, the paper's (6) or the place AADR or the paper names, located in OpenStreetMap (82) |
 | ● filled dot, card badge *not in AADR v66* | 8,800 published individuals not yet in AADR, each taken from its own paper (1,152 from Germany, 626 from Hungary and Romania, 867 from Britain, 533 from Italy, 361 from Slovenia, 422 from Spain, 183 from Turkey, 126 from Croatia, 87 from Greece, 57 from Bulgaria, 72 from Czechia, 211 from Georgia, 359 from Russia, 53 from Serbia, 47 from Cyprus, 303 from Poland, 82 from Ukraine, 24 from Lebanon, 237 from France, 145 from Denmark, 196 from Austria, 191 from Sweden, 64 from Finland, 14 from Lithuania, 11 from Moldova, 16 from Latvia, 5 from Syria, 26 from Armenia, 1 from Belarus, 1 from Bosnia-Herzegovina, 4 from the Lower Rhine–Meuse area, 112 from Egypt, 1,248 from China, 98 from the USA, 71 from Belgium, 72 from Mongolia, 2 from Taiwan, 227 from Colombia, 77 from the Republic of Korea, 66 from Peru, 48 from Fiji, 15 from Vanuatu, 5 from the Solomon Islands, 4 from Tonga, 24 from Iraq, 25 from Kazakhstan, 19 from Switzerland, 7 from Estonia, 2 from Luxembourg, 56 from Ireland, 1 from Iceland, 3 from the Netherlands, 5 from Thailand, 3 from Portugal, 4 from Brazil, 6 from the Canary Islands, 9 from Iran, 54 from Argentina, 26 from Canada, 8 from Mexico, 5 from Chile, 4 from India, 3 from the Dominican Republic, 2 from Bolivia, 2 from South Africa, 2 from Guadeloupe, 2 from Uruguay, 1 each from Belize, Japan, Malaysia, Pakistan, Slovakia, Turkmenistan and Yemen): Vyas et al. 2025 (397, preprint), Tian et al. 2026 (314), Yediay et al. 2024 (316, preprint), Schütz et al. 2025 (156), Gretzinger et al. 2025 (548), Schulz et al. 2025 (52), Skourtanioti et al. 2025 (230), Andreeva et al. 2025 (151), Andreeva et al. 2025, Genetic history of Rus', bioRxiv preprint (200), Vyas et al. 2023 (53), Croze et al. 2025 (50), Monnereau et al. 2026 (88), Tian et al. 2024 (28), Yüncü et al. 2025 (64), Reitsema et al. 2022 (43), Koptekin et al. 2025 (26), Fibiger et al. 2026 (27), Psonis et al. 2026 (26), Fontani et al. 2025 (23), Gerber et al. 2024 (23), Coia et al. 2023 (21), Blöcher et al. 2026 (263), Hofmanová et al. 2022 (65, preprint), Monnereau et al. 2024 (20), Laffranchi et al. 2024 (15), Ravasini et al. 2024 (14), Saupe et al. 2021 (11), Mathieson et al. 2018 (6), Freilich et al. 2021 (4), Novak et al. 2025 (4), Neparáczki et al. 2022 (2, John and Christopher Corvinus), Antonio et al. 2024 (1), Bagnasco Gianni et al. 2024 (1), Skourtanioti et al. 2020 (1), Weber et al. 2025 (1), Lazaridis et al. 2022 (11), Wengrow et al. 2025 (6), Posth et al. 2021 (4), Gînguță et al. 2023 (13), Nagy et al. 2021 (9), Maróti et al. 2022 (3), Gnecchi-Ruscone et al. 2024 (2), Penske et al. 2023 (3), Mattila et al. 2023 (4), Hajdu et al. 2026 (1), Varga et al. 2023 (1, St Ladislaus, pinned at his burial place), Olalde et al. 2026 (4), Carrión et al. 2026 (224), Olalde et al. 2026, bioRxiv preprint (490), Stamov et al. 2026 (52), Castells Navarro et al. 2026 (2), Legge et al. 2026 (7), Tabin et al. 2026 (9, preprint), Cummings et al. 2026 (15), Seersholm et al. 2026 (178), Romeyer-Dherbey et al. 2026 (177), Furtwängler et al. 2025 (132), da Silva et al. 2026 (129), Krzewińska et al. 2026 (132), da Silva et al. 2025 (83), Orfanou et al. 2026 (71), Golubiński et al. 2026 (39), Vuković et al. 2026 (29), Nordfors et al. 2025 (23), Zenczak et al. 2026 (23, the Piasts), Bretos Ezcurra et al. 2025 (24), Rodríguez-Varela et al. 2026 (13), Barbieri et al. 2025 (13, Napoleon's Grande Armée), Ivarsson-Aalders et al. 2025 (26), Maniatis et al. 2025 (3, Vergina), Wurst et al. 2024 (12), Loreille et al. 2018 (1), Drosou et al. 2018 (2, the Two Brothers), Hawass et al. 2010 (11, Tutankhamun's family; STR data only) and Hawass et al. 2012 (2, Ramesses III; STR data only), Sirak et al. 2024 (1, Soqotra), Harney et al. 2021 (6), Sirak et al. 2026 (227), Chen et al. 2025 (183), Shi et al. 2026 (175), Wang et al. 2026 (102), Zhu et al. 2024 (99), Gretzinger et al. 2022 (95), Moon et al. 2026 (77), Feldman et al. 2026 (72), Xiong et al. 2025 (70), Chang et al. 2026 (69), Du et al. 2024 (69), Salazar et al. 2023 (64), Serrano et al. 2023 (16), Stolarek et al. 2023 (185), Hui et al. 2024 (113), Scheib et al. 2024 (93), Beneker et al. 2025 (67), Harney et al. 2026 (48), Y. Wang et al. 2026 (38), Bai et al. 2026 (36), K. Wang et al. 2025 (31), Lee et al. 2025 (30), Fleskes et al. 2023, Charleston (30), C.-C. Wang et al. 2021 (26), Zeng et al. 2025 (13), Olalde et al. 2018 (21), R. Wang et al. 2025 (19), Gelabert et al. 2024 (18), Fleskes et al. 2023, Delaware (11), Rohrlach et al. 2021 (8), Immel et al. 2021 (6), Allentoft et al. 2024 (2), Arzelier et al. 2022 (27), Ran et al. 2025 (25), Gill et al. 2025 (21), Williams et al. 2026 (24), Neparáczki et al. 2019 (20), J. Lee et al. 2023 (17), Moroni et al. 2026 (15), Parker et al. 2020 (11), X. Wu et al. 2024 (11), Laffranchi et al. 2024, Cornaux (10), Gyuris et al. 2025 (1), Lazaridis et al. 2025 (1), Immel et al. 2021, Ellwangen (42), T. Liu et al. 2026 (33), R. Wang et al. 2025, Fudamen (17), Rodríguez-Varela et al. 2023 (16), H. Zhou et al. 2025 (15), Sirak et al. 2020 (14), Bonczarowska et al. 2025 (12), Bai et al. 2024 (10), H. Wang et al. 2023 (10), Roca-Rada et al. 2025, Mas d'en Boixos (15), Anastasiadou et al. 2024 (5), Villalba-Mouco et al. 2023 (5), Askapuli et al. 2026 (4), Kovács et al. 2026 (4), Roca-Rada et al. 2025, Portugal (3) Aydoğan et al. 2026 (44), Ning et al. 2026 (143), Haller et al. 2021, Lübeck (53), J. Wang et al. 2025 (34), Pallarés-Viña et al. 2026 (12), Manakhov et al. 2026 (6), Okovantsev et al. 2026 (2), Krause-Kyora et al. 2018 (2), Csáky et al. 2020 (28), Xiong et al. 2024, Hexi Corridor (30), individuals AADR leaves out of 25 papers or merges with another (41), 31 small papers, most of them behind FamilyTreeDNA records (310), 8 more from outside Europe (59), Qiu et al. 2026 (57), Krettek et al. 2026 (52), Schuenemann et al. 2017 (87), O'Sullivan et al. 2026 (38), Matisoo-Smith et al. 2018 (14), Amjadi et al. 2025 (8), T. Yang et al. 2026 (8), Chyleński et al. 2017 (6), Morez et al. 2023 (6), Dwivedi et al. 2025 (4), Ghalichi et al. 2024 (7), Rodríguez-Varela et al. 2017 (6), Patterson et al. 2022 (4), Olalde et al. 2023 (4) and Furtwängler et al. 2020 (1) | the paper's coordinates; where a paper gives none, AADR's for the paper's other samples from the same site, else the site named in it pinned from OpenStreetMap; the card says which |
-| ● filled dot, card note *find spot as FamilyTreeDNA Discover names it* | 270 individuals from Akbari et al. 2026 whose find spots the authors **anonymized** but FamilyTreeDNA Discover names ("Novi Sad 33762", "Tanais 26455"), from its Y tree and, since December 2026, its mtDNA tree, which lists women too | the map's site of that name, else the place in OpenStreetMap; the card says which, and that FTDNA cites no source |
-| ○ hollow ring | 878 individuals from Akbari et al. 2026 whose locations were **anonymized** by the authors | **inferred** by this project, see below |
+| ● filled dot, card note *find spot as FamilyTreeDNA Discover names it* | 269 individuals from Akbari et al. 2026 whose find spots the authors **anonymized** but FamilyTreeDNA Discover names ("Novi Sad 33762", "Tanais 26455"), from its Y tree and, since December 2026, its mtDNA tree, which lists women too | the map's site of that name, else the place in OpenStreetMap; the card says which, and that FTDNA cites no source |
 | ◆ diamond | 33 individuals added by hand from a PhD thesis (Rodrigues 2023, Romania) | the village or town named in the thesis |
 
 Colour shows the date, in five periods from before 5000 BCE to after 500 CE.
 
-## Inferred locations (hollow rings): read this first
+## Samples without a location: a table, not the map
 
-Akbari et al. (2026) list these individuals but replaced their country and
-coordinates with "anonymized"; their find spots are **not published**. This
-map infers a likely country from indirect evidence in the published data, and
-pins the individual at the site of the published sample the evidence points
-to. Every hollow ring's card states the evidence used and how reliable that
-kind of evidence is, and a **Shared DNA** line gives the amounts behind it
-(from 23abc's table of total shared cM per pair, which starts at 9 cM): each
-link of a chain of close relatives, the published people of the same period
-sharing 100 cM or more (by country) where the placement rests on such links,
-and what the individual shares with its anchor, so the strength of each
-connection can be judged.
+Akbari et al. (2026) list thousands of individuals whose country and
+coordinates they replaced with "anonymized"; their find spots are **not
+published**. Until December 2026 this map guessed a site for some of them (hollow
+rings, from lab numbers and shared DNA). Those guesses had too many mistakes
+and caused confusion, so **the map no longer shows inferred locations**. Only
+the anonymized individuals for whom FamilyTreeDNA Discover names a place are
+pinned (see the table above).
 
-| Evidence | Meaning | Right country in tests* | Site |
-|---|---|---|---|
-| Adjacent lab number | Skeletons are numbered in batches; a number 1-3 away from a published sample is usually the same batch | 99.5-99.8% | likely |
-| Block vote | Most published samples with nearby lab numbers (within 60) come from one country | 98.5% | region only |
-| Close relative | Shares 600+ cM of DNA with an already placed individual | 99.8% | follows the relative |
-| IBD link | Shares long DNA segments (100 cM or more in total) with published people who lived within 300 years | 99.6% | region only |
-| IBD link agreeing with a cohort vote | As above, for a family of relatives whose country comes from published samples of the same date and broad region; pinned only when both point to the same country | 99% | region only |
+All the others are listed in **FTDNA samples without a location**, a second
+table on the page, together with every other FamilyTreeDNA Discover sample
+that has no row on the map: 9,496 in all, 8,955 of them anonymized Akbari
+individuals and 541 named samples (mostly papers not yet added here, and
+samples known only from a sequence archive). Each row gives:
 
-\* Measured by hiding the known country of published samples and checking
-whether the same evidence recovers it. This measures the country; the exact
-site is less certain. Close relatives whose dates are more than 300 years apart
-are pinned with a caution (one of the two dates is wrong; published relatives
-dated that far apart still lay at the same site 92-94% of the time). Samples
-with weaker evidence are not shown.
+- what FamilyTreeDNA records: its Y and mtDNA calls, date, culture, the place
+  where it names one, study, coverage and data types;
+- for Akbari et al.'s individuals, the broad region their table still gives
+  (North, Central, Southwest, Southeast or East);
+- the people the sample shares **20 cM or more** with, strongest first, with
+  the amount (7,064 samples have at least one). Click a row to see them; a
+  partner on the map shows its site, country and date, and a click takes you to
+  its pin (2,289 samples have such a partner among their ten strongest).
 
-The shared-DNA figures behind *Close relative* and *IBD link* come from a table of
-total shared IBD (cM) per pair of samples compiled by **23abc**, a user of the
-genarchivist.net forum,
-not from Akbari et al.'s publication; its method is not published. Credit to 23abc.
+Shared DNA is a clue, not a location: hundreds of cM usually mean a close
+relative, while 20–50 cM can be distant kin from another region. The figures
+come from a table of total shared IBD (cM) per pair of samples compiled by
+**23abc**, a user of the genarchivist.net forum, who shared it; it is not part
+of Akbari et al.'s publication, and its method is not published. Credit to
+23abc.
 
-An inferred individual takes its anchor's culture as its label only when the
-two lived within 300 years of each other. 300 are dated further apart: I7888
-(1950 BCE) sits next to the Yamnaya burial I7891, about 700 years older. They are
-labelled "unpublished (Akbari 2026)", and the card names the anchor's culture
-and the gap. The site is then less certain, as one batch of samples can hold
-several periods of a site. Every inferred pin sits at its anchor as the map shows
-it, the publishing paper's site and coordinates where they replaced AADR's.
+Left out of the table: FamilyTreeDNA's "notable" people (mostly living or
+recent persons whose haplogroup comes from them or their relatives), modern
+forensic identifications and wartime victims, and second FamilyTreeDNA
+records of individuals already on the map.
 
-**Published anchors (since 28 November 2026).** Individuals that Akbari et
-al. anonymised but a later paper has published with a find spot (217 so far:
-Olalde et al. 2026, Stamov et al. 2026 in Bulgaria, Carrión et al. 2026,
-Harney et al. 2021 in Romania and Moldova, Sirak et al. 2020, and others) now serve as anchors
-too, with their paper's country and site, for every kind of evidence above
-except cohort votes (same date and broad region, which are never pinned). The
-tests above were re-run with them and the rates did not change. This placed
-187 more individuals, mostly beside the papers' own sites (Aul Kan Omurtag and
-Akva Kalide in Bulgaria, Épila and Cubillejo de la Sierra in Spain,
-Pocklington in England, Glăvănești, Cimișlia), and moved 16 pins, one of them
-to another country (I10490, from a Russian IBD link to Glăvănești beside the
-lab number I10487). Close-neighbour evidence (lab numbers 2-3 apart) is now
-weighed before block votes, as the tests rate it higher.
-
-**Re-run with the papers added since (1 December 2026).** The placements were
-re-run, with no rule changed, on the papers added after 28 November. Only
-Sirak et al. 2020 brings new anchors: its ear-bone samples include four
-individuals Akbari et al. anonymised (Blatné in Slovakia, Peugeot Garage in
-Kent, two at Olmo di Nogara in Italy). The other new papers' individuals are
-neither in the shared-DNA table nor numbered in the Reich lab's series, so
-they cannot anchor anyone. This placed 10 more individuals: four beside the
-Kent burial by lab number, five in northern Italy by shared DNA (region
-only), and a first-degree relative of the Blatné man. It moved 8 pins to
-Blatné from Czechia, Germany and Poland: three of his close relatives
-(819-1,704 cM), three lab-number neighbours, a relative of one of them, and
-one weak IBD link (I10586, 28 cM). One family
-is now split: I10588, I10606 and I10607 follow lab numbers to Blatné, while
-their closest relative I13765 (824-1,385 cM) stays at Praha-Stodůlky with
-I10587 and I13464, which are placed through a lab-number neighbour there.
-A card of an individual that a paper has since published says where this
-map showed it before; 42 cards had lost that note, or wrongly said the map
-could not place the individual, after earlier re-runs, and now have it back.
-
-**IBD minimum raised to 100 cM (3 December 2026).** An IBD link now places
-an individual only when the published partner shares at least 100 cM with
-it (it was 20 cM). In the tests, links of 20-29 cM recovered the right
-country 78% of the time and links of 30-99 cM 86%, against 99.6% at 100 cM
-or more. The map now shows 910 inferred individuals instead of 1,986: those
-placed by a weaker link, and relatives who followed them, are no longer
-shown (most in Italy, Hungary, Russia, Croatia, Belgium and Austria).
-Placements by lab number and by close relatives (600 cM or more) are
-unchanged. Pins described in the paragraphs above that rested on weaker
-links (I10586's 28 cM, the five Olmo di Nogara links of 22-40 cM) are among
-those removed.
-
-**Pins that used to be dropped (28 November 2026).** Now also pinned: 164
-individuals whose anchor is a published individual Akbari et al. list under a
-lab number AADR v66 does not use (their table gives its coordinates, which match
-a site of the same publication here, mostly Martinikerkhof in Groningen); 20 in
-families of close relatives attributed by a cohort vote, pinned where their IBD
-links point to the same country; 24 close relatives with conflicting dates (with
-a caution); and chains of relatives are followed up to ten links instead of five
-(24 pins rest on six or more). Still not shown:
-relatives of cohort-voted samples with no long shared segments with a dated
-published person (186), or whose segments point to another country (79; on
-published samples where the two disagree, the IBD links are right 58% of the
-time and the cohort vote 37%).
-
-When a paper later publishes one of these individuals, its own find spot
-replaces the inferred one and the card says where the map had placed it.
-71 have been published so far (Olalde et al. 2026 Nature and bioRxiv,
-Carrión et al. 2026, Stamov et al. 2026, Legge et al. 2026). They test the
-method, by the confidence the map gave each pin:
-
-| Confidence on the card | Published so far | Distance from the published find spot |
-|---|---|---|
-| site likely (including through relatives) | 34 | 33 within 1 km; I12902 95 km off |
-| region only (including through relatives) | 34 | median 26 km; 5 more than 200 km off (I41233 405 km, in Serbia instead of Bulgaria) |
-| site probable (a block of neighbouring lab numbers; including through relatives; no longer used, see below) | 3 | 246, 1,101 and 1,641 km off |
-
-Two lessons. "Site likely" pins have nearly all been right. Placements
-from a block of neighbouring lab numbers ("site probable") were wrong
-every time, and a wrong pin passes its error on to relatives placed
-through it (I23273, 1,641 km off through I22103). Since 22 November 2026
-every block placement is labelled "region only": the evidence supports
-the country, not the site.
-
-**FamilyTreeDNA Discover's places.** For 258 of these anonymized
-individuals FamilyTreeDNA Discover gives a country, and for most a place in
-the sample's name ("Novi Sad 33762"), though it cites no source for it.
-Where the place can be located, the map now pins the individual there (a
-filled dot; the card says so and where the coordinates come from); where
-FTDNA gives only a country, an inferred pin in that country is kept and one
-in another country is dropped (2). Checked against the 90 such individuals
-a paper has since published, FTDNA's place lay within 5 km of the paper's
-find spot for 81 (median 0 km); the 8 far ones were same-named places
-picked by the geocoding, not FTDNA errors. FTDNA's places expose the
-weakness of block votes: of 42 inferred pins they replace, 27 were in the
-wrong country (25 of them "region only" block votes; ~20 Avar-period
-samples from Novi Sad, Serbia, had been pinned on the island of Hvar,
-Croatia; three Latvians in England), and the median move is 357 km. The
-"98.5%" above was measured on other batches; treat "region only" pins as
-country guesses that can be wrong for whole lab batches.
-
-**These pins are working hypotheses, not recorded find spots. Do not cite
-them as the location of a sample.** When these individuals are published,
-their real locations replace anything shown here.
+**FamilyTreeDNA Discover's places.** For some anonymized individuals
+FamilyTreeDNA Discover names a place in the sample's name ("Novi Sad 33762"),
+though it cites no source for it. Where the place can be located, the map pins
+the individual there (a filled dot; the card says so and where the coordinates
+come from). Checked against the 90 such individuals a paper has since
+published, FTDNA's place lay within 5 km of the paper's find spot for 81
+(median 0 km); the 8 far ones were same-named places picked by the geocoding,
+not FTDNA errors. When a paper publishes one of these individuals, its row
+replaces the FTDNA pin.
 
 ## Other things this map does to the data
 
@@ -706,10 +612,7 @@ their real locations replace anything shown here.
   Titles come from Crossref, by each paper's DOI. In the search box, `pub:`
   matches the same names: `pub:pontic pub:crossroads`.
   Region is the UN's M49 subregion of the country (Hungary and Romania are
-  Eastern Europe, Serbia and Croatia Southern Europe). Unpublished samples
-  are listed under their anchor's culture, marked [inferred], when the two
-  lived within 300 years of each other; the others under "unpublished
-  (Akbari 2026)". *Coverage*
+  Eastern Europe, Serbia and Croatia Southern Europe). *Coverage*
   takes a minimum and/or maximum (`1` = at least 1×); samples without a
   coverage figure drop out once it is set. **Reset all filters** clears
   everything. The page address keeps every filter, so copying it shares
@@ -720,13 +623,17 @@ their real locations replace anything shown here.
   go to that sample on the map. **Copy table** copies every row, in the
   current order, ready to paste into Excel or Google Sheets (selecting with
   the mouse only reaches the rows on screen).
+- **FTDNA samples without a location** opens the table of FamilyTreeDNA
+  samples that are not on the map (see *Samples without a location* above).
+  Type words to search it (every word must appear in the row: `R-L20 Southwest`),
+  click a heading to sort, click a row to see whom the sample shares 20 cM or
+  more with; **Copy table** copies its rows.
 - **Draw area** lets you outline a region by hand: click its corners on the
   map, then click the first corner again (or double-click, or press Enter)
   to close it. Backspace removes the last corner; Esc cancels. Only samples
   inside the outline stay on the map, in the table (which opens by itself)
   and in the CSV, together with any search and date filter. The outline is
-  kept in the page address, so copying the link shares it. Inferred samples
-  (hollow rings) count by their pin. **Clear area** removes it.
+  kept in the page address, so copying the link shares it. **Clear area** removes it.
 - **Hide filters / Show filters** (next to the title) folds everything above
   the map away; the title bar then shows the sample count and how many
   filters are active. On phones the filters start folded, and the page
@@ -749,8 +656,8 @@ card names its source, and the table below lists them all.
 
 **Credits.** Two users of the genarchivist.net forum contributed data: **ArmandoR1b**
 the ybyra calls added since the map was made (242 runs) and his hand checks of
-samples' reads, and **23abc** the table of shared IBD used to place the anonymized
-samples. Please credit them when you reuse those parts.
+samples' reads, and **23abc** the table of shared IBD listed with the samples
+that have no location. Please credit them when you reuse those parts.
 
 ## Sources and licences
 
@@ -772,12 +679,12 @@ samples. Please credit them when you reuse those parts.
 | Not in AADR: buk013, buk031, ukr005, ukr117 | Mattila T. M. et al. (2023) Genetic continuity, isolation, and gene flow in Stone Age Central and Eastern Europe, *Communications Biology* 6:793, doi:[10.1038/s42003-023-05131-3](https://doi.org/10.1038/s42003-023-05131-3), Supplementary Data 1 | please cite the paper |
 | Not in AADR: BPDOM01 | Hajdu T. et al. (2026) Murder in cold blood? Forensic and bioarchaeological identification of the skeletal remains of Béla, Duke of Macsó (c. 1245-1272), *Forensic Science International: Genetics* 81:103381, doi:[10.1016/j.fsigen.2025.103381](https://doi.org/10.1016/j.fsigen.2025.103381), Supplementary Information | please cite the paper |
 | Not in AADR: SZTL (King Ladislaus I) | Varga G. I. B. et al. (2023) The archaeogenomic validation of Saint Ladislaus' relic provides insights into the Árpád dynasty's genealogy, *Journal of Genetics and Genomics* 50:58-61, doi:[10.1016/j.jgg.2022.06.008](https://doi.org/10.1016/j.jgg.2022.06.008), Table S1b. The sample is his skull relic (Győr); the pin is his burial place, the cathedral of Várad (Oradea), from historical sources | please cite the paper |
-| Not in AADR: I7018, I12902, SWA001, I13659; 40 more in AADR | Olalde I. et al. (2026) Lasting Lower Rhine–Meuse forager ancestry shaped Bell Beaker expansion, *Nature* 652:938-946, doi:[10.1038/s41586-026-10111-8](https://doi.org/10.1038/s41586-026-10111-8). Site, coordinates, date, sex, coverage, mtDNA and Y from its Supplementary Table 1; radiocarbon dates also in Supplementary Table 16, site context in its Supplementary Information. I7018 and I12902 were shown before as anonymised Akbari et al. 2026 samples at inferred find spots (Malonne, Ottoland), now at the paper's (Grotte Rousseau, Mienakker) | please cite the paper |
-| Not in AADR: 224 individuals; 10 more in AADR | Carrión P. et al. (2026) Contrasting demographic impacts of Roman colonization and early medieval migrations in the Iberian Peninsula, *Cell* 189, doi:[10.1016/j.cell.2026.09.052](https://doi.org/10.1016/j.cell.2026.09.052). Locality, coordinates, date, sex, mtDNA and Y from its Table S1A (radiocarbon dates also in Table S5A). Left out: the 9 individuals the paper itself flags for contamination. Two were shown before as anonymised Akbari et al. 2026 samples at inferred find spots in Sicily (I22103, I23273) | please cite the paper |
-| Not in AADR: 490 individuals; 3 more in AADR | Olalde I. et al. (2026) Ancient DNA reveals matrilineal organisation and recurrent unions between dominant matrilines in Iron Age Britain, *bioRxiv* preprint, doi:[10.64898/2026.08.03.742615](https://doi.org/10.64898/2026.08.03.742615). Locality, coordinates, date, sex, coverage, mtDNA and Y from its Supplementary Table 1 (East Yorkshire: Wetwang Slack, Pocklington, Melton and others). Left out: the 4 the paper's own assessment marks FAIL. 64 were shown before as anonymised Akbari et al. 2026 samples at inferred find spots | please cite the preprint |
-| Not in AADR: 52 individuals | Stamov S. et al. (2026) Paleogenomic evidence for genetic heterogeneity and prior admixture in Gothic-associated communities of late antique Bulgaria, *Frontiers in Genetics* 17:1864752, doi:[10.3389/fgene.2026.1864752](https://doi.org/10.3389/fgene.2026.1864752). Site, coordinates, date, sex, coverage, mtDNA and Y from its Supplementary Table S1 (Aquae Calidae near Burgas, and the Aul of Khan Omurtag); the 15 individuals the paper set aside from its analyses (a probable later burial horizon, or museum samples without verifiable context) from Table S2, with the paper's reason on each card. Left out: I42006, which fails the paper's quality check. 41 were anonymised in Akbari et al. 2026 and not shown before; I41233 was shown at an inferred find spot in Serbia | open access, CC BY; please cite the paper |
+| Not in AADR: I7018, I12902, SWA001, I13659; 40 more in AADR | Olalde I. et al. (2026) Lasting Lower Rhine–Meuse forager ancestry shaped Bell Beaker expansion, *Nature* 652:938-946, doi:[10.1038/s41586-026-10111-8](https://doi.org/10.1038/s41586-026-10111-8). Site, coordinates, date, sex, coverage, mtDNA and Y from its Supplementary Table 1; radiocarbon dates also in Supplementary Table 16, site context in its Supplementary Information. I7018 and I12902 are anonymised in Akbari et al. 2026 | please cite the paper |
+| Not in AADR: 224 individuals; 10 more in AADR | Carrión P. et al. (2026) Contrasting demographic impacts of Roman colonization and early medieval migrations in the Iberian Peninsula, *Cell* 189, doi:[10.1016/j.cell.2026.09.052](https://doi.org/10.1016/j.cell.2026.09.052). Locality, coordinates, date, sex, mtDNA and Y from its Table S1A (radiocarbon dates also in Table S5A). Left out: the 9 individuals the paper itself flags for contamination. | please cite the paper |
+| Not in AADR: 490 individuals; 3 more in AADR | Olalde I. et al. (2026) Ancient DNA reveals matrilineal organisation and recurrent unions between dominant matrilines in Iron Age Britain, *bioRxiv* preprint, doi:[10.64898/2026.08.03.742615](https://doi.org/10.64898/2026.08.03.742615). Locality, coordinates, date, sex, coverage, mtDNA and Y from its Supplementary Table 1 (East Yorkshire: Wetwang Slack, Pocklington, Melton and others). Left out: the 4 the paper's own assessment marks FAIL. | please cite the preprint |
+| Not in AADR: 52 individuals | Stamov S. et al. (2026) Paleogenomic evidence for genetic heterogeneity and prior admixture in Gothic-associated communities of late antique Bulgaria, *Frontiers in Genetics* 17:1864752, doi:[10.3389/fgene.2026.1864752](https://doi.org/10.3389/fgene.2026.1864752). Site, coordinates, date, sex, coverage, mtDNA and Y from its Supplementary Table S1 (Aquae Calidae near Burgas, and the Aul of Khan Omurtag); the 15 individuals the paper set aside from its analyses (a probable later burial horizon, or museum samples without verifiable context) from Table S2, with the paper's reason on each card. Left out: I42006, which fails the paper's quality check. 42 were anonymised in Akbari et al. 2026 | open access, CC BY; please cite the paper |
 | Not in AADR: I37347, I37348 | Castells Navarro L. et al. (2026) Reconnecting the dead in Iron Age Britain: funerary processing and long-distance connectivity at Loch Borralie, Scotland, *Antiquity* 100:996-1014, doi:[10.15184/aqy.2026.10353](https://doi.org/10.15184/aqy.2026.10353). Radiocarbon dates from its Table 1, sex, mtDNA and Y from Table 2, the cairn's position from its grid reference (NC 3790 6761) | open access, CC BY; please cite the paper |
-| Not in AADR: 7 individuals; I18599 also in AADR | Legge M. et al. (2026) Rediscovering the dead: reanalysis of a lost Iron Age cemetery at Highsted, Kent, *Oxford Journal of Archaeology* 45(4), doi:[10.1111/ojoa.70030](https://doi.org/10.1111/ojoa.70030). Highsted: sex, mtDNA and Y from its Table 5, radiocarbon dates from Table 2 (individuals without their own date get the span of the cemetery's two dates), the site from its grid reference (TQ 908 618). I18598 and I18600 were shown before as anonymised Akbari et al. 2026 samples at an inferred find spot, which was right. Tothill Street (I36960, I41276): published only in the kinship notes of its supplement (date, site, coordinates, mtDNA), as distant relatives of a Highsted woman | please cite the paper |
+| Not in AADR: 7 individuals; I18599 also in AADR | Legge M. et al. (2026) Rediscovering the dead: reanalysis of a lost Iron Age cemetery at Highsted, Kent, *Oxford Journal of Archaeology* 45(4), doi:[10.1111/ojoa.70030](https://doi.org/10.1111/ojoa.70030). Highsted: sex, mtDNA and Y from its Table 5, radiocarbon dates from Table 2 (individuals without their own date get the span of the cemetery's two dates), the site from its grid reference (TQ 908 618). Tothill Street (I36960, I41276): published only in the kinship notes of its supplement (date, site, coordinates, mtDNA), as distant relatives of a Highsted woman | please cite the paper |
 | Not in AADR: 397 individuals (Slovenia 361, Italy 36) | Vyas D. N. et al. (2025) The shifting dynamics of ancestry and culture at a post-Roman crossroads, *bioRxiv* preprint, doi:[10.64898/2025.12.12.693924](https://doi.org/10.64898/2025.12.12.693924). Site, archaeological and radiocarbon dates (lab numbers from Table S3), sex, coverage, mtDNA and Y from its Supplemental Table S1; the 21 sites, which it gives no coordinates for, from OpenStreetMap. Left out: the 13 the paper treats as contaminated | please cite the preprint |
 | Not in AADR: 548 individuals (Germany 382, Croatia 107, Poland 30, Ukraine 24, Latvia 5) | Gretzinger J. et al. (2025) Ancient DNA connects large-scale migration with the spread of Slavs, *Nature*, doi:[10.1038/s41586-025-09437-6](https://doi.org/10.1038/s41586-025-09437-6), Supplementary Table S1. Thirteen Brücken (Germany) lab codes, BRC001 and others, are also used for Saupe et al. 2021's Italian individuals; on the map they read BRC001_Brücken and so on. Left out: 9 rows the table marks identical to another individual, and the samples it assesses as FAILED, except BRC045 and DRH050, which FamilyTreeDNA has called (shown with the assessment). Where the paper fails a sample's mtDNA or Y contamination test, that call is not shown | please cite the paper |
 | Not in AADR: 52 individuals (Czechia: Pohansko 42, Břeclav - Líbivá 10) | Schulz I., Zlámalová D. et al. (2025) Ancient genomes provide evidence of demographic shift to Slavic-associated groups in Moravia, *Genome Biology* 26:259, doi:[10.1186/s13059-025-03700-9](https://doi.org/10.1186/s13059-025-03700-9) (University of Fribourg), Additional files 1-4: the 18 individuals with genomes (sex, Y and mtDNA from Dataset S7; radiocarbon with lab numbers from SI Tables S2-S3) and 34 the paper screened at low depth and adds to its groups in some analyses (site, grave and archaeology only; the card says so). The paper gives no coordinates: both sites pinned from OpenStreetMap. LIB11's Y call, E1b-Z21298, is one the paper itself marks uncertain ("sub E-V13"); it is taken as E-V13, and FamilyTreeDNA, which has all 11 men, places him on the E-L241 line of E-V13 | please cite the paper |
@@ -839,7 +746,7 @@ samples. Please credit them when you reuse those parts.
 | Not in AADR: 175 individuals (Mogou and other sites in Gansu, China) | Shi H. et al. (2026) Genomics and social practices at Mogou and other Gansu sites during prehistoric trans-Eurasian exchange, *Cell* 189:5802-5820, doi:[10.1016/j.cell.2026.07.050](https://doi.org/10.1016/j.cell.2026.07.050), Table S1.1 (site, coordinates, culture, tomb, sex, mtDNA, Y, coverage, radiocarbon) and S1.2 (kinship); undated individuals take the approximate age the paper gives their site. Left out as in the paper: second samples of one individual and contaminated samples, except where FamilyTreeDNA has called the individual (a Y or an mtDNA call) (shown, the card giving the paper's warning) | please cite the paper |
 | Not in AADR: 102 individuals (eight sites in Henan and Hebei, China) | Wang R. et al. (2026) A 6000-year genomic transect in the middle Yellow River, *National Science Review* 13:nwag395, doi:[10.1093/nsr/nwag395](https://doi.org/10.1093/nsr/nwag395), Table S1A (site, period, sex, coverage, mtDNA, Y, radiocarbon); undated individuals take the age of their group as the paper gives it; second samples of one individual left out. The paper gives no coordinates: each site is pinned at the city or county it names (OpenStreetMap) | please cite the paper |
 | Not in AADR: 99 individuals (Songshan, Guizhou, China) | Zhu K. et al. (2024) The demic diffusion of Han culture into the Yunnan-Guizhou plateau inferred from ancient genomes, *National Science Review* 11:nwae387, doi:[10.1093/nsr/nwae387](https://doi.org/10.1093/nsr/nwae387), Tables S1A and S1B (dynasty, sex, coverage, mtDNA, Y; radiocarbon for 8); undated individuals take the span of their dynasty; contaminated samples left out, except where FamilyTreeDNA has called the individual (a Y or an mtDNA call) (shown, the card giving the paper's warning). The paper gives no coordinates: pinned at Gui'an New Area (OpenStreetMap) | please cite the paper |
-| Not in AADR: 95 individuals (England, Germany); AADR rows corrected from their paper: 359 (I0792 is AADR's OAI011, by Akbari et al. 2026's table) | Gretzinger J. et al. (2022) The Anglo-Saxon migration and the formation of the early English gene pool, *Nature* 610:112-119, doi:[10.1038/s41586-022-05247-2](https://doi.org/10.1038/s41586-022-05247-2), Supplementary Table S1 (burial, site, coordinates, date, sex, coverage, mtDNA, Y, the paper's quality assessment). Left out: the individuals it assesses as FAILED or critically contaminated, except where FamilyTreeDNA has called the individual (a Y or an mtDNA call) (shown, the card giving the paper's warning). For its 358 individuals in AADR, the paper's date, sex, mtDNA and Y. One of the 95, I0766, is an Akbari et al. 2026 individual this map had inferred at Oakington (through a relative); the paper places her there | please cite the paper |
+| Not in AADR: 95 individuals (England, Germany); AADR rows corrected from their paper: 359 (I0792 is AADR's OAI011, by Akbari et al. 2026's table) | Gretzinger J. et al. (2022) The Anglo-Saxon migration and the formation of the early English gene pool, *Nature* 610:112-119, doi:[10.1038/s41586-022-05247-2](https://doi.org/10.1038/s41586-022-05247-2), Supplementary Table S1 (burial, site, coordinates, date, sex, coverage, mtDNA, Y, the paper's quality assessment). Left out: the individuals it assesses as FAILED or critically contaminated, except where FamilyTreeDNA has called the individual (a Y or an mtDNA call) (shown, the card giving the paper's warning). For its 358 individuals in AADR, the paper's date, sex, mtDNA and Y. | please cite the paper |
 | Not in AADR: 77 individuals (Imdang and Joyeong tombs, Gyeongsan, Republic of Korea) | Moon H. et al. (2026) Ancient genomes reveal an extensive kinship network and endogamy in a Three-Kingdoms period society in Korea, *Science Advances* 12:eady8614, doi:[10.1126/sciadv.ady8614](https://doi.org/10.1126/sciadv.ady8614), Data S1 (tomb, sex, coverage, mtDNA, Y, kinship; libraries of one individual merged as the paper does), dated by each tomb's dating in the Supplementary Materials (tombs it does not date take the span of the dated ones, 275-575 CE); contaminated samples left out, except where FamilyTreeDNA has called the individual (a Y or an mtDNA call) (shown, the card giving the paper's warning). The paper gives no coordinates: pinned at the Gyeongsan quarters that bear the sites' names (OpenStreetMap) | please cite the paper |
 | Not in AADR: 72 individuals (Fiji, Vanuatu, the Solomon Islands, Tonga) | Feldman M. et al. (2026) Ancient genomes reveal distinct human dispersals and social stratification in the settlement history of western Remote Oceania, *Cell* 189:6882-6897, doi:[10.1016/j.cell.2026.07.044](https://doi.org/10.1016/j.cell.2026.07.044), Tables S1A, S1B and S1F (site, coordinates, date, sex, mtDNA); the paper gives several candidate Y calls per man, which the card lists, so only FamilyTreeDNA's call is placed. The three the paper excludes are left out | please cite the paper |
 | Not in AADR: 70 individuals (Yangshao, Majiayao, Songze and neighbouring cultures, China) | Xiong J. et al. (2025) The genomic history of East Asian Middle Neolithic millet- and rice-agricultural populations, *Cell Genomics* 5:100976, doi:[10.1016/j.xgen.2025.100976](https://doi.org/10.1016/j.xgen.2025.100976), Table S1 (site, coordinates, date, sex, coverage, mtDNA, Y); samples the paper marks not to be used left out, except where FamilyTreeDNA has called the individual (a Y or an mtDNA call) (shown, the card giving the paper's warning); map IDs written as FamilyTreeDNA writes them (I30301x), because the Reich lab uses the same I-numbers for other people; the card names the paper's own number | please cite the paper |
@@ -923,7 +830,7 @@ samples. Please credit them when you reuse those parts.
 | Not in AADR: 59 individuals from 8 papers outside Europe | Willmann et al. 2018, *PLOS ONE*, doi:[10.1371/journal.pone.0196482](https://doi.org/10.1371/journal.pone.0196482) (Le Mans, 8); Pedersen et al. 2022, *Molecular Biology and Evolution*, doi:[10.1093/molbev/msab351](https://doi.org/10.1093/molbev/msab351) (Calingasta mummies, 5); Ziesemer et al. 2019, *American Journal of Physical Anthropology*, doi:[10.1002/ajpa.23763](https://doi.org/10.1002/ajpa.23763) (10); Lindo et al. 2016, *Nature Communications*, doi:[10.1038/ncomms13175](https://doi.org/10.1038/ncomms13175) (Prince Rupert Harbour, 24); Fleskes et al. 2025, *American Journal of Biological Anthropology*, doi:[10.1002/ajpa.70110](https://doi.org/10.1002/ajpa.70110) (Norfolk, 5); Fehren-Schmitz et al. 2017, *Current Biology*, doi:[10.1016/j.cub.2017.09.029](https://doi.org/10.1016/j.cub.2017.09.029) (Rapa Nui, 5); K. Wang et al. 2023, *Current Biology*, doi:[10.1016/j.cub.2022.11.062](https://doi.org/10.1016/j.cub.2022.11.062) (NIZ001); Coutinho et al. 2021, *American Journal of Physical Anthropology*, doi:[10.1002/ajpa.24236](https://doi.org/10.1002/ajpa.24236) (vaa001). Each from its own paper's tables | please cite the papers |
 | Site locations where a paper gives no coordinates | [OpenStreetMap](https://www.openstreetmap.org/copyright) (Nominatim): the street, district or village the paper's site name gives | ODbL; &copy; OpenStreetMap contributors |
 | Anonymized samples: dates, coverage | Akbari A. et al. (2026) Ancient DNA reveals pervasive directional selection across West Eurasia, *Nature*, doi:[10.1038/s41586-026-10358-1](https://doi.org/10.1038/s41586-026-10358-1), supplementary data | the publisher's and authors' terms; please cite the paper |
-| Shared DNA used to place anonymized samples (*Close relative*, *IBD link*, the block-vote veto) | a table of total shared IBD (cM) per pair of samples, compiled by **23abc** (genarchivist.net forum), who shared it; not part of Akbari et al. 2026, method not published (values from 9.0 cM up) | credit to 23abc |
+| Shared DNA listed in the table of samples without a location (partners at 20 cM or more) | a table of total shared IBD (cM) per pair of samples, compiled by **23abc** (genarchivist.net forum), who shared it; not part of Akbari et al. 2026, method not published (values from 9.0 cM up) | credit to 23abc |
 | ybyra calls added since the map was made (*ybyra, this map* on the cards; 242 runs) | made with ybyra by **ArmandoR1b** (genarchivist.net) | please credit ArmandoR1b |
 | mtDNA calls for the Akbari individuals | third-party calls on the Akbari 2026 data, received with the Y calls | as received; please cite Akbari et al. 2026 |
 | Y tree | [FamilyTreeDNA public Y-DNA haplotree](https://www.familytreedna.com/public/y-dna-haplotree/R), downloaded 2026-11-20 | FamilyTreeDNA's; no licence stated. Used to place and search the calls; only branch names are shown |
@@ -946,8 +853,8 @@ adapt and share it, also commercially, as long as you credit this map (see
 *How to cite this map*) and say what you changed. That work is the
 corrections to AADR and to the papers (dates, labels, sexes, coordinates),
 the Y placements and hand checks made for the map, the links between the
-codes different sources use for the same individual, the inferred find
-spots of the anonymized samples, and the notes written on the cards. The
+codes different sources use for the same individual, and the notes written
+on the cards. The
 facts themselves, and the data of the sources listed above, are not covered
 by this licence and keep their own terms.
 
