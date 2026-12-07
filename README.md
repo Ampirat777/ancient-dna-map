@@ -625,9 +625,13 @@ replaces the FTDNA pin.
   the mouse only reaches the rows on screen).
 - **FTDNA samples without a location** opens the table of FamilyTreeDNA
   samples that are not on the map (see *Samples without a location* above).
-  Type words to search it (every word must appear in the row: `R-L20 Southwest`),
-  click a heading to sort, click a row to see whom the sample shares 20 cM or
-  more with; **Copy table** copies its rows.
+  Its search box works like the map's: `y:V13` (or `E-V13`, `V13` alone) finds
+  that branch of FamilyTreeDNA's Y tree and everything below it, `mt:H1` H1 and
+  its subclades, `culture:`, `site:` / `country:` (the place), `id:` and `pub:`
+  narrow to one field, and other words match anywhere in the row
+  (`y:L151 Southwest`); all terms must match. Click a heading to sort (the Y
+  column sorts in tree order), click a row to see whom the sample shares 20 cM
+  or more with; **Copy table** copies its rows.
 - **Draw area** lets you outline a region by hand: click its corners on the
   map, then click the first corner again (or double-click, or press Enter)
   to close it. Backspace removes the last corner; Esc cancels. Only samples
