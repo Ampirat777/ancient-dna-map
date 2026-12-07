@@ -89,7 +89,11 @@ replaces the FTDNA pin.
     the placement as uncertain.
   - *Shared DNA.* Two or more dated people share 20 cM or more with the sample
     (23abc's table), and all of them lived more than 1,500 years later, or all
-    more than 1,500 years earlier.
+    more than 1,500 years earlier. Where they are all later (I1103, dated
+    6500–6200 BCE, matches only medieval people), the note reads **"Date
+    likely wrong, or the sample contaminated"**: if the date is right, the DNA
+    tested may not be all this person's, since contamination with DNA of later
+    people, or a sample mixed up with a later one, gives the same matches.
 
   Both checks were tuned on the map's radiocarbon-dated individuals, whose
   dates were taken as right. The Y check fires on 3 of the 4,858 with an FTDNA
