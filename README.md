@@ -43,7 +43,9 @@ samples known only from a sequence archive). Each row gives:
 - the people the sample shares **20 cM or more** with, strongest first, with
   the amount (7,064 samples have at least one). Click a row to see them; a
   partner on the map shows its site, country and date, and a click takes you to
-  its pin (2,289 samples have such a partner among their ten strongest).
+  its pin (2,289 samples have such a partner among their ten strongest);
+- a *Date check* where the date is likely wrong (see *Dates that are likely
+  wrong* below).
 
 Shared DNA is a clue, not a location: hundreds of cM usually mean a close
 relative, while 20–50 cM can be distant kin from another region. The figures
@@ -73,6 +75,36 @@ replaces the FTDNA pin.
   outside their own date range (for example I6184: "1900-1450 BCE", mean 275
   BCE). Where the two disagree, the map resolves it and says so on the card
   ("Date check").
+- **Dates that are likely wrong.** Some dates do not fit the DNA. Take
+  I41062, an anonymized individual in the table. He is dated 2500 BCE, but
+  FamilyTreeDNA puts him on E-BY6039. By FTDNA's own estimate, that branch
+  split from E-BY6038 about 1294 BCE (95% range 2136–610 BCE). Both dated
+  people he shares 20 cM or more with lived much later, in 250 CE and 1200 CE.
+  Such a date gets the note **"Date likely wrong"**, with the reason and the
+  numbers, when either of two checks fires:
+  - *Y branch age.* FamilyTreeDNA puts a man on a branch that split from its
+    parent branch later than his date (FTDNA Discover's age for the split,
+    downloaded 2026-12-07). Even the earliest end of FTDNA's 95% range must be
+    later than the latest date given for him. Not applied where FTDNA marks
+    the placement as uncertain.
+  - *Shared DNA.* Two or more dated people share 20 cM or more with the sample
+    (23abc's table), and all of them lived more than 1,500 years later, or all
+    more than 1,500 years earlier.
+
+  Both checks were tuned on the map's radiocarbon-dated individuals, whose
+  dates were taken as right. The Y check fires on 3 of the 4,858 with an FTDNA
+  call (0.06%). The shared-DNA check fires on 3 of the 1,590 that have two or
+  more radiocarbon-dated partners (0.19%). One partner alone is not enough:
+  4.4% of radiocarbon-dated pairs sharing 20 cM or more lived more than 1,000
+  years apart. Ice Age hunter-gatherers such as Bichon share that much with
+  people who lived thousands of years later.
+
+  A radiocarbon date is a measurement, so a radiocarbon-dated individual is not
+  judged by shared DNA. Where his Y branch is too young for it, the card says
+  that the radiocarbon date and FTDNA's branch age disagree, not which one is
+  wrong. The note is under *Date check*, in the table (hover over it or click
+  the row) and on the card. Flagged now: 20 in the table, 8 on the map.
+  The dates themselves are left as published.
 - **Sex and Y-DNA called here.** AADR lists 1,358 individuals with unknown sex
   and no Y call. For those, sex was called from the X and Y read rates and the
   Y haplogroup with yhaplo, from the public AADR genotypes. These are always
@@ -846,6 +878,7 @@ that have no location. Please credit them when you reuse those parts.
 | mtDNA calls for the Akbari individuals | third-party calls on the Akbari 2026 data, received with the Y calls | as received; please cite Akbari et al. 2026 |
 | Y tree | [FamilyTreeDNA public Y-DNA haplotree](https://www.familytreedna.com/public/y-dna-haplotree/R), downloaded 2026-11-20 | FamilyTreeDNA's; no licence stated. Used to place and search the calls; only branch names are shown |
 | FTDNA haplogroups and names of ancient samples (also the place names used for anonymized Akbari individuals) | [FamilyTreeDNA Discover](https://discover.familytreedna.com/), as compiled by [ancientsampledb.app](https://ancientsampledb.app/) | FamilyTreeDNA's; no licence stated. Shown with credit on every card |
+| Y branch ages (the "Date likely wrong" check) | [FamilyTreeDNA Discover](https://discover.familytreedna.com/)'s Y tree: the estimated age of each branch (mean and 95% range), downloaded 2026-12-07 | FamilyTreeDNA's; no licence stated. Quoted with credit in the date notes |
 | SNP names between trees | [YFull YTree](https://github.com/YFullTeam/YTree) v14.06.0, © YFull | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); used to translate SNP names, not shown |
 | SNP name synonyms | ISOGG Y-DNA Haplogroup Tree 2016, as packaged with [yhaplo](https://github.com/23andMe/yhaplo) | used only to translate SNP names, not shown |
 | SNP names and positions | [Yleaf](https://github.com/genid/Yleaf) SNP tables (hg38), Erasmus MC | GPL-3.0; used only to translate SNP names, not shown or shipped |
