@@ -9,6 +9,8 @@ sortable table shows every sample that matches your search.
 
 **Open the map:** https://ampirat777.github.io/ancient-dna-map/
 
+**Companion page, deep-ancestry clusters (G25):** https://ampirat777.github.io/ancient-dna-map/clusters.html
+
 ## What is on the map
 
 | Marker | Samples | Location |
@@ -698,6 +700,55 @@ Shchepilovo, in Yasnogorsky District, and Discover does not say which).
   `index.html?q=y:V13&to=1 CE#id=I2762`.
 - **Layers** (top right): grey or OpenStreetMap background; rivers on or off.
 
+## Deep-ancestry clusters (G25)
+
+A separate page, [clusters.html](https://ampirat777.github.io/ancient-dna-map/clusters.html),
+groups the map's samples with good genomes into genetic clusters by their G25
+(Global25) coordinates. It takes dates, sites, labels and haplogroups from this
+map, and each ID on it opens the sample's card here.
+
+- **Who is on it:** 22,854 ancient individuals with G25 coordinates, at least
+  25% of the G25 markers read and a sequencing depth of at least 0.25×. Where
+  no G25 version states its share of markers read, a depth of at least 0.5×
+  stands in for it. This applies to the G25 coordinates of Akbari et al. 2026's
+  anonymised samples. Among samples with both numbers, 97% at 0.5–1× and 99%
+  at 1× or more have 25% of the markers.
+  - 14,317 have a location on the map.
+  - 8,537 have **no location yet**: they come from the map's table of samples
+    without a location, mostly Akbari et al. 2026's anonymised individuals.
+    They are clustered like everyone else, but have no point on the map and no
+    location-based flags. Each is marked "no location yet", and its ID opens
+    that table.
+  - The two archaic humans (Neanderthal / Denisovan) are left out, because
+    every deep source is a modern human.
+- **Deep ancestry:** each person's coordinates are fitted as a mix of 20 deep
+  sources (the best non-negative fit, summing to 100%). The bars show them in 8
+  colour families: WHG, EHG/ANE, CHG/Iran_N, Anatolia_N, Levant_N, N. African,
+  East Eurasian and Sub-Saharan. Hovering, the details and the table list every
+  source. The fit distance says how much is left unexplained.
+- **Clusters:** 23 groups and 134 subgroups (Ward's clustering of the
+  coordinates). Inside each subgroup are tight clusters in which every two people
+  are within 5.0 G25 units (×100): 1,584, of them 1,356 with two or more people.
+  Group 0 holds everyone older than 15,000 BCE. Each group, subgroup and cluster
+  is named after the regions holding most of its located people. A switch
+  arranges the list by continent and region instead, with "No location yet" as
+  a region of its own.
+- **Flags:**
+  - *Singleton:* in no tight cluster.
+  - *Far from their cluster's home.*
+  - *Unlike their neighbours:* genetically unlike the people buried within
+    150 km and 250 years.
+  - *Match people of another age:* their 10 closest G25 matches all lived more
+    than 3,000 years from them, and nobody within 1,500 years of them is close.
+    This often means contamination, a sample mix-up or a wrong date.
+- **Details:** each person's coverage and the exact G25 coordinates used, ready
+  to copy, with their closest G25 matches.
+
+**Credits:** G25 (Global25) was created by **Davidski**. The G25 coordinates
+of the ancient samples were collected by the **genarchivist.net** forum and its
+members. The coordinates keep their creator's terms; this site's licences do
+not cover them.
+
 ## How to cite this map
 
 > Ampirat777 (2026). *Ancient DNA samples by find spot* [interactive map].
@@ -897,6 +948,7 @@ that have no location. Please credit them when you reuse those parts.
 | SNP names and positions | [Yleaf](https://github.com/genid/Yleaf) SNP tables (hg38), Erasmus MC | GPL-3.0; used only to translate SNP names, not shown or shipped |
 | Thesis samples (◆) | Rodrigues S. M. (2023) *Archaeogenetics and Palaeogenetics of Southeast and Eastern Europe*, PhD thesis, University of Huddersfield ([record](https://pure.hud.ac.uk/en/studentTheses/archaeogenetics-and-palaeogenetics-of-southeast-and-eastern-europ/)) | facts cited from the thesis; please cite it |
 | Rivers | [Natural Earth](https://www.naturalearthdata.com/) 1:10m rivers and lake centrelines | public domain |
+| G25 coordinates (the clusters page only) | G25 (Global25), created by Davidski; the coordinates of the ancient samples collected by the genarchivist.net forum and its members | their creator's terms; not covered by this site's licences |
 | Background map | [OpenFreeMap](https://openfreemap.org), [OpenMapTiles](https://www.openmaptiles.org/), data &copy; [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | ODbL (data); free to use |
 | Paper names in the *Paper* filter | [Crossref](https://www.crossref.org) metadata (REST API), by each paper's DOI | Crossref's bibliographic metadata: [no restrictions (CC0)](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) |
 | Map libraries | [Leaflet](https://leafletjs.com) 1.9.4, [MapLibre GL JS](https://maplibre.org) 5.24.1, [maplibre-gl-leaflet](https://github.com/maplibre/maplibre-gl-leaflet) 0.1.4 | their open-source licences |
@@ -923,7 +975,8 @@ by this licence and keep their own terms.
 3. After a minute the map is live at
    `https://<your-user-name>.github.io/<repository-name>/`.
 
-To update it, replace `index.html` with a newly built map and push again.
+To update it, replace `index.html` with a newly built map (and `clusters.html`
+with a newly built clusters page) and push again.
 
 ## Corrections
 
