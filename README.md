@@ -728,7 +728,7 @@ map, and each ID on it opens the sample's card here.
   source. The fit distance says how much is left unexplained.
 - **Clusters:** 23 groups and 134 subgroups (Ward's clustering of the
   coordinates). Inside each subgroup are tight clusters in which every two people
-  are within 5.0 G25 units (×100): 1,584, of them 1,356 with two or more people.
+  are within 7.0 G25 units (×100): 573, of them 521 with two or more people.
   Group 0 holds everyone older than 15,000 BCE. Each group, subgroup and cluster
   is named after the regions holding most of its located people. A switch
   arranges the list by continent and region instead, with "No location yet" as
