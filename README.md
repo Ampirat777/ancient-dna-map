@@ -17,7 +17,7 @@ sortable table shows every sample that matches your search.
 |---|---|---|
 | ● filled dot | 20,737 published individuals from the Allen Ancient DNA Resource (AADR v66) | the coordinates AADR records for the site, which are sometimes the nearest town; for 88 that AADR gives without coordinates, the paper's (6) or the place AADR or the paper names, located in OpenStreetMap (82) |
 | ● filled dot, card badge *not in AADR v66* | 8,971 published individuals not yet in AADR, each taken from its own paper (1,152 from Germany, 626 from Hungary and Romania, 872 from Britain, 533 from Italy, 361 from Slovenia, 422 from Spain, 184 from Turkey, 126 from Croatia, 87 from Greece, 57 from Bulgaria, 72 from Czechia, 211 from Georgia, 450 from Russia, 53 from Serbia, 47 from Cyprus, 304 from Poland, 82 from Ukraine, 24 from Lebanon, 244 from France, 153 from Denmark, 196 from Austria, 191 from Sweden, 64 from Finland, 14 from Lithuania, 11 from Moldova, 16 from Latvia, 5 from Syria, 26 from Armenia, 1 from Belarus, 1 from Bosnia-Herzegovina, 4 from the Lower Rhine–Meuse area, 112 from Egypt, 1,247 from China, 101 from the USA, 71 from Belgium, 72 from Mongolia, 2 from Taiwan, 227 from Colombia, 83 from the Republic of Korea, 66 from Peru, 48 from Fiji, 15 from Vanuatu, 5 from the Solomon Islands, 4 from Tonga, 24 from Iraq, 70 from Kazakhstan, 19 from Switzerland, 6 from Estonia, 2 from Luxembourg, 56 from Ireland, 1 from Iceland, 3 from the Netherlands, 5 from Thailand, 7 from Japan, 3 from Portugal, 4 from Brazil, 6 from the Canary Islands, 9 from Iran, 54 from Argentina, 26 from Canada, 8 from Mexico, 5 from Chile, 4 from India, 3 from the Dominican Republic, 2 from Bolivia, 2 from South Africa, 2 from Guadeloupe, 2 from Uruguay, 1 each from Belize, Malaysia, Pakistan, Slovakia, Turkmenistan and Yemen): Vyas et al. 2025 (397, preprint), Tian et al. 2026 (314), Yediay et al. 2024 (316, preprint), Schütz et al. 2025 (156), Gretzinger et al. 2025 (548), Schulz et al. 2025 (52), Skourtanioti et al. 2025 (230), Andreeva et al. 2025 (151), Andreeva et al. 2025, Genetic history of Rus', bioRxiv preprint (200), Vyas et al. 2023 (53), Croze et al. 2025 (50), Monnereau et al. 2026 (88), Tian et al. 2024 (28), Yüncü et al. 2025 (64), Reitsema et al. 2022 (43), Koptekin et al. 2025 (26), Fibiger et al. 2026 (27), Psonis et al. 2026 (26), Fontani et al. 2025 (23), Gerber et al. 2024 (23), Coia et al. 2023 (21), Blöcher et al. 2026 (263), Hofmanová et al. 2022 (65, preprint), Monnereau et al. 2024 (20), Laffranchi et al. 2024 (15), Ravasini et al. 2024 (14), Saupe et al. 2021 (11), Mathieson et al. 2018 (6), Freilich et al. 2021 (4), Novak et al. 2025 (4), Neparáczki et al. 2022 (2, John and Christopher Corvinus), Antonio et al. 2024 (1), Bagnasco Gianni et al. 2024 (1), Skourtanioti et al. 2020 (1), Weber et al. 2025 (1), Lazaridis et al. 2022 (11), Wengrow et al. 2025 (6), Posth et al. 2021 (4), Gînguță et al. 2023 (13), Nagy et al. 2021 (9), Maróti et al. 2022 (3), Gnecchi-Ruscone et al. 2024 (2), Penske et al. 2023 (3), Mattila et al. 2023 (4), Hajdu et al. 2026 (1), Varga et al. 2023 (1, St Ladislaus, pinned at his burial place), Olalde et al. 2026 (4), Carrión et al. 2026 (224), Olalde et al. 2026, bioRxiv preprint (494), Stamov et al. 2026 (52), Castells Navarro et al. 2026 (2), Legge et al. 2026 (7), Tabin et al. 2026 (9, preprint), Cummings et al. 2026 (15), Seersholm et al. 2026 (178), Romeyer-Dherbey et al. 2026 (177), Furtwängler et al. 2025 (132), da Silva et al. 2026 (129), Krzewińska et al. 2026 (132), da Silva et al. 2025 (83), Orfanou et al. 2026 (71), Golubiński et al. 2026 (39), Vuković et al. 2026 (29), Nordfors et al. 2025 (23), Zenczak et al. 2026 (24, the Piasts), Bretos Ezcurra et al. 2025 (24), Rodríguez-Varela et al. 2026 (13), Barbieri et al. 2025 (13, Napoleon's Grande Armée), Ivarsson-Aalders et al. 2025 (26), Maniatis et al. 2025 (3, Vergina), Wurst et al. 2024 (12), Loreille et al. 2018 (1), Drosou et al. 2018 (2, the Two Brothers), Hawass et al. 2010 (11, Tutankhamun's family; STR data only) and Hawass et al. 2012 (2, Ramesses III; STR data only), Sirak et al. 2024 (1, Soqotra), Harney et al. 2021 (6), Sirak et al. 2026 (227), Chen et al. 2025 (183), Shi et al. 2026 (175), Wang et al. 2026 (102), Zhu et al. 2024 (99), Gretzinger et al. 2022 (94), Moon et al. 2026 (77), Feldman et al. 2026 (72), Xiong et al. 2025 (70), Chang et al. 2026 (69), Du et al. 2024 (69), Salazar et al. 2023 (64), Serrano et al. 2023 (16), Stolarek et al. 2023 (185), Hui et al. 2024 (113), Scheib et al. 2024 (93), Beneker et al. 2025 (67), Harney et al. 2026 (48), Y. Wang et al. 2026 (38), Bai et al. 2026 (36), K. Wang et al. 2025 (31), Lee et al. 2025 (30), Fleskes et al. 2023, Charleston (30), C.-C. Wang et al. 2021 (26), Zeng et al. 2025 (13), Olalde et al. 2018 (21), R. Wang et al. 2025 (19), Gelabert et al. 2024 (18), Fleskes et al. 2023, Delaware (11), Rohrlach et al. 2021 (8), Immel et al. 2021 (6), Allentoft et al. 2024 (1), Arzelier et al. 2022 (27), Ran et al. 2025 (25), Gill et al. 2025 (21), Williams et al. 2026 (24), Neparáczki et al. 2019 (20), J. Lee et al. 2023 (17), Moroni et al. 2026 (15), Parker et al. 2020 (11), X. Wu et al. 2024 (11), Laffranchi et al. 2024, Cornaux (10), Gyuris et al. 2025 (1), Lazaridis et al. 2025 (1), Immel et al. 2021, Ellwangen (42), T. Liu et al. 2026 (33), R. Wang et al. 2025, Fudamen (17), Rodríguez-Varela et al. 2023 (16), H. Zhou et al. 2025 (15), Sirak et al. 2020 (14), Bonczarowska et al. 2025 (12), Bai et al. 2024 (10), H. Wang et al. 2023 (9), Roca-Rada et al. 2025, Mas d'en Boixos (15), Anastasiadou et al. 2024 (5), Villalba-Mouco et al. 2023 (5), Askapuli et al. 2026 (4), Kovács et al. 2026 (4), Roca-Rada et al. 2025, Portugal (3) Aydoğan et al. 2026 (44), Ning et al. 2026 (143), Haller et al. 2021, Lübeck (53), J. Wang et al. 2025 (34), Pallarés-Viña et al. 2026 (12), Manakhov et al. 2026 (6), Okovantsev et al. 2026 (2), Krause-Kyora et al. 2018 (2), Csáky et al. 2020 (28), Xiong et al. 2024, Hexi Corridor (30), Ghalichi et al. 2026 (45), Özdemir et al. 2026 (90, preprint), individuals AADR leaves out of 25 papers or merges with another (41), 36 small papers, most of them behind FamilyTreeDNA records (328), 12 more from outside Europe (75), Qiu et al. 2026 (57), Krettek et al. 2026 (52), Schuenemann et al. 2017 (87), O'Sullivan et al. 2026 (38), Matisoo-Smith et al. 2018 (14), Amjadi et al. 2025 (8), T. Yang et al. 2026 (8), Chyleński et al. 2017 (6), Morez et al. 2023 (6), Dwivedi et al. 2025 (4), Ghalichi et al. 2024 (7), Rodríguez-Varela et al. 2017 (6), Patterson et al. 2022 (4), Olalde et al. 2023 (4) and Furtwängler et al. 2020 (1) | the paper's coordinates; where a paper gives none, AADR's for the paper's other samples from the same site, else the site named in it pinned from OpenStreetMap; the card says which |
-| ● filled dot, card note *find spot as FamilyTreeDNA Discover names it* | 314 individuals from Akbari et al. 2026 whose find spots the authors **anonymized** but FamilyTreeDNA Discover names ("Novi Sad 33762", "Tanais 26455"), from its Y tree and, since December 2026, its mtDNA tree, which lists women too | the map's site of that name, else the place in OpenStreetMap, else the town or village Discover gives for the site (Šarengrad for Klopare; three villages OpenStreetMap lacks from Wikidata and Russian Wikipedia); the card says which, and that FTDNA cites no source |
+| ● filled dot, card note *find spot as FamilyTreeDNA Discover names it* | 315 individuals from Akbari et al. 2026 whose find spots the authors **anonymized** but FamilyTreeDNA Discover names ("Novi Sad 33762", "Tanais 26455"), from its Y tree and, since December 2026, its mtDNA tree, which lists women too | the map's site of that name, else the place in OpenStreetMap, else the town or village Discover gives for the site (Šarengrad for Klopare; three villages OpenStreetMap lacks from Wikidata and Russian Wikipedia); the card says which, and that FTDNA cites no source |
 | ◆ diamond | 33 individuals added by hand from a PhD thesis (Rodrigues 2023, Romania) | the village or town named in the thesis |
 
 Colour shows the date, in five periods from before 5000 BCE to after 500 CE.
@@ -168,9 +168,12 @@ Shchepilovo, in Yasnogorsky District, and Discover does not say which).
     that calls it female is taken to be mistaken (90 samples that AADR,
     their paper or this project had as female or unknown; the card says so).
     FTDNA's calls are read from FTDNA Discover itself: its Y tree lists
-    16,746 ancient samples with the branch each sits on today (fetched
-    2026-11-23), joined with the ancientsampledb.app copy, which links most
+    16,762 ancient samples with the branch each sits on today (fetched
+    2026-12-10), joined with the ancientsampledb.app copy, which links most
     of them to AADR IDs. Where the two differ, Discover's call is used.
+    Eight samples FTDNA has since dropped from Discover (Gurgy 141 among
+    them) keep the call FTDNA gave them before, and their card (or their
+    row in the table of samples without a location) says so.
     FTDNA often files an ancient sample under the paper's lab ID (PVper125
     for AADR's PV-125). Such a record is linked when the site letters and
     the grave or sample number agree in both IDs and in FTDNA's sample name
@@ -201,7 +204,7 @@ Shchepilovo, in Yasnogorsky District, and Discover does not say which).
     at R-FT300554 with his son HG01778 (not in AADR; on the map from the
     1000 Genomes pedigree), as ArmandoR1b found on Discover.
   - **mtDNA from FamilyTreeDNA too.** FTDNA Discover's mtDNA tree lists
-    27,289 ancient samples, women included (crawled 2026-12-05). Where it
+    27,289 ancient samples, women included (crawled 2026-12-10). Where it
     has a sample, its mtDNA haplogroup is the one shown (about 18,100
     samples), and the paper's or AADR's call is not mentioned. The card
     says when FTDNA itself marks the branch as uncertain. A sample is matched
@@ -707,14 +710,15 @@ groups the map's samples with good genomes into genetic clusters by their G25
 (Global25) coordinates. It takes dates, sites, labels and haplogroups from this
 map, and each ID on it opens the sample's card here.
 
-- **Who is on it:** 22,846 ancient individuals with G25 coordinates, at least
+- **Who is on it:** 22,870 ancient individuals with G25 coordinates, at least
   25% of the G25 markers read and a sequencing depth of at least 0.25×. Where
   no G25 version states its share of markers read, a depth of at least 0.5×
   stands in for it. This applies to the G25 coordinates of Akbari et al. 2026's
-  anonymised samples. Among samples with both numbers, 97% at 0.5–1× and 99%
+  anonymised samples and to rows whose marker share the G25 sheet gives as
+  unknown. Among samples with both numbers, 97% at 0.5–1× and 99%
   at 1× or more have 25% of the markers.
-  - 14,313 have a location on the map.
-  - 8,533 have **no location yet**: they come from the map's table of samples
+  - 14,338 have a location on the map.
+  - 8,532 have **no location yet**: they come from the map's table of samples
     without a location, mostly Akbari et al. 2026's anonymised individuals.
     They are clustered like everyone else, but have no point on the map and no
     location-based flags. Each is marked "no location yet", and its ID opens
@@ -735,7 +739,7 @@ map, and each ID on it opens the sample's card here.
   source. The fit distance says how much is left unexplained.
 - **Clusters:** 23 groups and 134 subgroups (Ward's clustering of the
   coordinates). Inside each subgroup are tight clusters in which every two people
-  are within 7.0 G25 units (×100): 579, of them 527 with two or more people.
+  are within 7.0 G25 units (×100): 578, of them 523 with two or more people.
   Group 0 holds everyone older than 15,000 BCE. Each group, subgroup and cluster
   is named after the regions holding most of its located people. A switch
   arranges the list by continent and region instead, with "No location yet" as
@@ -957,9 +961,9 @@ that have no location. Please credit them when you reuse those parts.
 | Shared DNA listed in the table of samples without a location (partners at 20 cM or more) | a table of total shared IBD (cM) per pair of samples, compiled by **23abc** (genarchivist.net forum), who shared it; not part of Akbari et al. 2026, method not published (values from 9.0 cM up) | credit to 23abc |
 | ybyra calls added since the map was made (*ybyra, this map* on the cards; 242 runs) | made with ybyra by **ArmandoR1b** (genarchivist.net) | please credit ArmandoR1b |
 | mtDNA calls for the Akbari individuals | third-party calls on the Akbari 2026 data, received with the Y calls | as received; please cite Akbari et al. 2026 |
-| Y tree | [FamilyTreeDNA public Y-DNA haplotree](https://www.familytreedna.com/public/y-dna-haplotree/R), downloaded 2026-11-20 | FamilyTreeDNA's; no licence stated. Used to place and search the calls; only branch names are shown |
+| Y tree | [FamilyTreeDNA public Y-DNA haplotree](https://www.familytreedna.com/public/y-dna-haplotree/R), version of 2026-12-09, downloaded 2026-12-10 | FamilyTreeDNA's; no licence stated. Used to place and search the calls; only branch names are shown |
 | FTDNA haplogroups and names of ancient samples (also the place names used for anonymized Akbari individuals) | [FamilyTreeDNA Discover](https://discover.familytreedna.com/), as compiled by [ancientsampledb.app](https://ancientsampledb.app/) | FamilyTreeDNA's; no licence stated. Shown with credit on every card |
-| Y branch ages (the "Date likely wrong" check) | [FamilyTreeDNA Discover](https://discover.familytreedna.com/)'s Y tree: the estimated age of each branch (mean and 95% range), downloaded 2026-12-07 | FamilyTreeDNA's; no licence stated. Quoted with credit in the date notes |
+| Y branch ages (the "Date likely wrong" check) | [FamilyTreeDNA Discover](https://discover.familytreedna.com/)'s Y tree: the estimated age of each branch (mean and 95% range), downloaded 2026-12-10 | FamilyTreeDNA's; no licence stated. Quoted with credit in the date notes |
 | SNP names between trees | [YFull YTree](https://github.com/YFullTeam/YTree) v14.06.0, © YFull | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); used to translate SNP names, not shown |
 | SNP name synonyms | ISOGG Y-DNA Haplogroup Tree 2016, as packaged with [yhaplo](https://github.com/23andMe/yhaplo) | used only to translate SNP names, not shown |
 | SNP names and positions | [Yleaf](https://github.com/genid/Yleaf) SNP tables (hg38), Erasmus MC | GPL-3.0; used only to translate SNP names, not shown or shipped |
