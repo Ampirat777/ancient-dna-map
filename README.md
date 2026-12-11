@@ -754,6 +754,19 @@ map, and each ID on it opens the sample's card here.
     This often means contamination, a sample mix-up or a wrong date.
 - **Details:** each person's coverage and the exact G25 coordinates used, ready
   to copy, with their closest G25 matches.
+- **Next best clusters:** each person's details also name the two other tight
+  clusters closest to them (clusters with every member within 7.0 of them
+  first, then the smallest average distance), next to the average and furthest
+  distance to the people of their own cluster.
+- **Hover a bar:** the person's find spot gets a ring on the map while the
+  pointer is on their ancestry bar. The person whose details are open below
+  the bars or the table gets a dashed ring. A long strip of bars scrolls
+  sideways.
+- **Draw area:** click corners on the map to outline a region, as on the
+  sample map. The map, bars, table, timeline and the counts in the list on the
+  left then cover only the people found inside it; groups and clusters with
+  nobody there are hidden. People with no location yet are outside any area.
+  *Clear area* brings everyone back.
 - **Your own coordinates:** paste scaled G25 coordinates (one or more lines,
   "Name,25 numbers") into *Place your own G25 coordinates*. Your browser fits
   them to the same 20 deep sources and places each line in the tight cluster
