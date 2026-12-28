@@ -313,8 +313,9 @@ Shchepilovo, in Yasnogorsky District, and Discover does not say which).
   ArmandoR1b, Mandrin_1600, Mezmaiskaya2_final and Spy_final are shown as
   *Early Human* and not placed on the tree (AADR's automatic P-P284 and F
   are not used).
-  For 14 men of Aydoğan et al. 2026 (Anatolia, 6600-3300 BCE) the Y calls
-  come from a read check made for this map: the authors' chromosome Y reads
+  For 4 men of Aydoğan et al. 2026 (Anatolia, 6600-3300 BCE: CDH16, hkm007,
+  hkm174, hkm194) the Y calls come from a read check made for this map, as
+  FamilyTreeDNA has not called them yet: the authors' chromosome Y reads
   (their BAMs at the European Nucleotide Archive, already trimmed of the
   damage-prone read ends) were read at every SNP of FamilyTreeDNA's tree.
   A branch counts when its derived reads outnumber ancestral ones at least
@@ -322,10 +323,9 @@ Shchepilovo, in Yasnogorsky District, and Discover does not say which).
   reads, one of them a transversion. A single deeper read is named on the
   card but not used, as each man's own data show about 2-3 stray derived
   reads per 10,000 transversion observations, enough to put one somewhere
-  below a call by chance; two single reads agreeing on one line are used
-  (bah010, ugh005). Most calls refine the paper's (bar091 H2 to H-SK1180,
-  gkm001 G2a2b to G-FTK388); hkm007, with no call in the paper, is H-Z19008.
-  apn007 and ktb185 keep the paper's calls, and four men have too few reads.
+  below a call by chance; two single reads agreeing on one line are used.
+  hkm007, with no call in the paper, is H-Z19008. FamilyTreeDNA has called
+  13 of the paper's other men; they carry its calls.
   For pcw110 (Corded Ware, Szczytna, Poland) ybyra gives only P-P226 (score
   16), but ArmandoR1b's manual check finds 2 reads for M269's equivalents
   and 1 for L23 genuine although they are transitions: he is placed at
@@ -435,7 +435,7 @@ Shchepilovo, in Yasnogorsky District, and Discover does not say which).
   sites: MJ-42 takes Järve et al. 2019's Chelyabinsk coordinates, and the
   Poltavka men I0374 and I8745, whose site is Nikolaevka III on the Samara
   River (Mathieson et al. 2015; FamilyTreeDNA Discover), are pinned on that
-  river at Bogatoye, the exact village being unknown (their cards say so). AADR points in the wrong region, found by the cluster page's region check, take their papers' coordinates or the corrected sign: CDE001-005 (Cuba; AADR's point is in India), S_Mixtec-1 and -2 (Mexico; AADR's is in Myanmar), GOR001 Gorokhovets (latitude and longitude swapped; Peltola et al. 2023), La Lechuza I30896-I30898 and I42408 (Argentina, Maravall-López et al. 2025; AADR's is in Guatemala), PRD001 Pradis and JAZ001 Yazykovo (Posth et al. 2023; AADR's are in France and near Ulyanovsk, 657 km from Yazykovo in Tver Oblast). CRS002 (Villalba-Mouco et al. 2023) had its longitude printed without the decimal point.
+  river at Bogatoye, the exact village being unknown (their cards say so). AADR points in the wrong region, found by the cluster page's region check, take their papers' coordinates or the corrected sign: CDE001-005 (Cuba; AADR's point is in India), S_Mixtec-1 and -2 (Mexico; AADR's is in Myanmar), GOR001 Gorokhovets (latitude and longitude swapped; Peltola et al. 2023), La Lechuza I30896-I30898 and I42408 (Argentina, Maravall-López et al. 2025; AADR's is in Guatemala), PRD001 Pradis and JAZ001 Yazykovo (Posth et al. 2023; AADR's are in France and near Ulyanovsk, 657 km from Yazykovo in Tver Oblast). CRS002 (Villalba-Mouco et al. 2023) had its longitude printed without the decimal point. The five Perachora Cave individuals (Koptekin et al. 2023) take the paper's coordinates: AADR puts them at Lake Vouliagmeni on the Attica coast, about 84 km from the Lake Vouliagmeni at Perachora in Corinthia, where the cave is.
 - **AADR rows: the publishing paper first.** Where the map has the
   publishing paper's own tables (Maróti et al. 2022, Gerber et al. 2024,
   Gnecchi-Ruscone et al. 2024, Mattila et al. 2023, McColl et al. 2026,
@@ -960,7 +960,7 @@ that have no location. Please credit them when you reuse those parts.
 | Not in AADR: 5 individuals (Ardales, Las Aguilillas, Los Caserones) | Villalba-Mouco V. et al. (2023) A 23,000-year-old southern Iberian individual links human groups that lived in Western Europe before and after the Last Glacial Maximum, *Nature Ecology & Evolution*, doi:[10.1038/s41559-023-01987-0](https://doi.org/10.1038/s41559-023-01987-0), Table S1.2 | please cite the paper |
 | Not in AADR: 4 individuals (Golden Horde mausoleums, Ulytau) | Askapuli A. et al. (2026) Genomes of the Golden Horde elites and their implications for the rulers of the Mongol Empire, *PNAS* 123:e2531003123, doi:[10.1073/pnas.2531003123](https://doi.org/10.1073/pnas.2531003123), Table 1 and Dataset S1 | please cite the paper |
 | Not in AADR: 4 individuals (Royal Basilica, Székesfehérvár) | Kovács B. et al. (2026) Genetic identification of Árpád Dynasty members from the ossuary of the Royal Basilica at Székesfehérvár, *iScience* 29:116365, doi:[10.1016/j.isci.2026.116365](https://doi.org/10.1016/j.isci.2026.116365), Tables S2-S3A | please cite the paper |
-| Not in AADR: 44 individuals (Barcın, Uğurlu, Gedikkaya, Aşağı Pınar, Gülpınar, Hakemi Use, Çadır Höyük, Köşk Höyük, Balıklı, Yumuktepe, Öküzini, Katsambas on Crete); newer data on 2 AADR rows (Çatalhöyük cch351, cch352) | Aydoğan A. et al. (2026) Paleogenomics illuminates mobility and changing lifeways in Chalcolithic Anatolia, *Cell*, doi:[10.1016/j.cell.2026.10.041](https://doi.org/10.1016/j.cell.2026.10.041), Tables S1, S2 and S4; Y calls of 14 men from a read check of the authors' BAMs (ENA PRJEB98139) | please cite the paper |
+| Not in AADR: 44 individuals (Barcın, Uğurlu, Gedikkaya, Aşağı Pınar, Gülpınar, Hakemi Use, Çadır Höyük, Köşk Höyük, Balıklı, Yumuktepe, Öküzini, Katsambas on Crete); newer data on 2 AADR rows (Çatalhöyük cch351, cch352) | Aydoğan A. et al. (2026) Paleogenomics illuminates mobility and changing lifeways in Chalcolithic Anatolia, *Cell*, doi:[10.1016/j.cell.2026.10.041](https://doi.org/10.1016/j.cell.2026.10.041), Tables S1, S2 and S4; Y calls from FamilyTreeDNA Discover for 13 men, and for 4 more from a read check of the authors' BAMs (ENA PRJEB98139) | please cite the paper |
 | Not in AADR: 143 individuals (East Tianshan, Hami, Xinjiang); newer data on 10 AADR rows (Ning et al. 2019's Shirenzigou) | Ning C. et al. (2026) Ancient DNA unveils distinctive ancestries in the Bronze and Iron Ages of East Tianshan, *Science*, doi:[10.1126/science.adv1295](https://doi.org/10.1126/science.adv1295), Data S1A; individuals without their own radiocarbon date take the span of their group's dates | please cite the paper |
 | Not in AADR: 53 individuals (Heiligen-Geist-Hospital mass burial, Lübeck) | Haller M. et al. (2021) Mass burial genomics reveals outbreak of enteric paratyphoid fever in the Late Medieval trade city Lübeck, *iScience* 24:102419, doi:[10.1016/j.isci.2021.102419](https://doi.org/10.1016/j.isci.2021.102419), Document S1 Table S3 (the individuals in its PCA); the same skeletons were HLA-typed in Haller et al. 2021, *Frontiers in Immunology* | please cite the paper |
 | Not in AADR: 34 individuals (Qianweigou, Beijing) | Wang J. et al. (2025) Genomic profiling of a six-generation patrilineal family of the Ming-Qing dynasties in China, *iScience* 28:112968, doi:[10.1016/j.isci.2025.112968](https://doi.org/10.1016/j.isci.2025.112968), Table 1 and Data S3 | please cite the paper |
