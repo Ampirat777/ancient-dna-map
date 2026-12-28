@@ -232,6 +232,37 @@ Shchepilovo, in Yasnogorsky District, and Discover does not say which).
     call counts like a Y call: a sample its paper leaves out (contaminated,
     failed, a second sample, screening only) is shown when FTDNA has called
     it, with the paper's reason on the card.
+  - **YFull's calls.** YFull lists the ancient samples it has analysed on
+    its website, paper by paper. The lists of 114 papers (4,102 different
+    samples, saved on 2026-12-28) match 2,969 samples here, by code and
+    country. YFull lists 380 of them under codes the map does not carry:
+    ENA sample and run accessions, GenBank mitogenome accessions and
+    laboratory IDs. 354 are linked through the sample name the authors
+    deposited at ENA or GenBank, or through the papers' own tables
+    (Maróti et al. 2022 Data S1A for the Szeged “per” codes, Gerber et al.
+    2024 Table S1, Kumar et al. 2022 Table S1, Fowler et al. 2021,
+    Gnecchi-Ruscone et al. 2022 for Csáky et al. 2020's codes, Amorim et
+    al. 2018 for Vai et al. 2019's Longobard isolates), each only when
+    exactly one map row carries the name and the country, mtDNA and Y
+    letters agree. 26 are linked by hand (KOZ14 = KBS14, Pericei09 =
+    PER09, the Corvins of Lepoglava ...).
+    FamilyTreeDNA's call stays the one shown, except where YFull places the
+    sample deeper on the same line and FTDNA's own tree has no branch there
+    yet. Then YFull's call is shown under FTDNA's, and the Y path says where
+    FTDNA's tree ends. This applies to 8 Y calls: ans017, CSK044, MGS231,
+    STRAZ_I_62, Mln43, CGG_2_106524, SZM-38 and SZRV-147. FTDNA's call
+    stands where YFull is on another branch or higher, and also where
+    FTDNA's tree has the deeper branch but FTDNA placed the man higher
+    (148 men). mtDNA follows the
+    same rule, judged by mutations: YFull's call replaces FTDNA's only when
+    its extra mutations fall in no branch below FTDNA's call on FTDNA's
+    Mitotree (184 samples). Mutations at the 52 positions where the two
+    reference sequences (RSRS and rCRS) differ, and at known hotspots, do
+    not count; where nothing else is left, FTDNA's call stands. Without an
+    FTDNA call, YFull's call comes first (24 Y calls, 294 mtDNA calls). The
+    card names the paper YFull lists the sample under. The CSV marks
+    YFull's calls in `y_yfull`, `y_yfull_below_ftdna`, `yfull_paper` and
+    `mt_from_yfull`.
   - **Other codes.** The same individual often has several codes: the
     paper's (the map's own ID wherever the paper gives one), AADR's library
     IDs, other IDs in the paper's table, the codes later papers and AADR's
@@ -241,12 +272,13 @@ Shchepilovo, in Yasnogorsky District, and Discover does not say which).
     *Other codes*, the CSV has them in `other_codes`, and the search finds a
     sample by any of them.
   - **Without an FTDNA call** the sample's other calls are shown, each with
-    who made it (a ybyra run made for this map by ArmandoR1b, the publishing
+    who made it (YFull's, a ybyra run made for this map by ArmandoR1b, the publishing
     paper's own call, AADR's manual or automatic call, this project's yhaplo
     call), under the note "no FamilyTreeDNA assignment: unconfirmed, may be of
     low quality". Its tree place comes from the first of them in that order.
-    ybyra comes first because it agrees with FTDNA most often where both
-    called the same sample (ybyra 98%, AADR 96%, this project 96%); the
+    YFull and ybyra come first because they agree with FTDNA most often
+    where both called the same sample (YFull 98%, ybyra 98%, AADR 96%, this
+    project 96%); the
     paper's call ranks above AADR's because the map follows the publishing
     paper wherever it has one. ybyra calls from an older spreadsheet remain
     only on samples with no FTDNA, AADR or ArmandoR1b call (13 samples, 4 of
@@ -1001,9 +1033,12 @@ that have no location. Please credit them when you reuse those parts.
 | ybyra calls added since the map was made (*ybyra, this map* on the cards; 242 runs) | made with ybyra by **ArmandoR1b** (genarchivist.net) | please credit ArmandoR1b |
 | mtDNA calls for the Akbari individuals | third-party calls on the Akbari 2026 data, received with the Y calls | as received; please cite Akbari et al. 2026 |
 | Y tree | [FamilyTreeDNA public Y-DNA haplotree](https://www.familytreedna.com/public/y-dna-haplotree/R), version of 2026-12-09, downloaded 2026-12-10 | FamilyTreeDNA's; no licence stated. Used to place and search the calls; only branch names are shown |
+| YFull haplogroups of ancient samples (Y and mtDNA) | [YFull](https://www.yfull.com/)'s lists of the ancient samples in each paper, saved by hand on 2026-12-28 (114 papers) | YFull's; no licence stated. Shown with credit on every card |
+| Sample names behind YFull's accession codes | [ENA](https://www.ebi.ac.uk/ena/) sample and run records, [NCBI GenBank](https://www.ncbi.nlm.nih.gov/nuccore/) records (the isolate name) | Public archive metadata; used only to match YFull's samples to the map's rows, not shown |
 | FTDNA haplogroups and names of ancient samples (also the place names used for anonymized Akbari individuals) | [FamilyTreeDNA Discover](https://discover.familytreedna.com/), as compiled by [ancientsampledb.app](https://ancientsampledb.app/) | FamilyTreeDNA's; no licence stated. Shown with credit on every card |
 | Y branch ages (the "Date likely wrong" check) | [FamilyTreeDNA Discover](https://discover.familytreedna.com/)'s Y tree: the estimated age of each branch (mean and 95% range), downloaded 2026-12-10 | FamilyTreeDNA's; no licence stated. Quoted with credit in the date notes |
-| SNP names between trees | [YFull YTree](https://github.com/YFullTeam/YTree) v14.06.0, © YFull | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); used to translate SNP names, not shown |
+| SNP names between trees | [YFull YTree](https://github.com/YFullTeam/YTree) v14.08.0, © YFull | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); used to translate SNP names and to compare YFull's calls with FTDNA's, not shown |
+| mtDNA trees for comparing YFull's and FTDNA's calls | [YFull MTree](https://github.com/YFullTeam/MTree) 1.02.24222, © YFull; FamilyTreeDNA's [Mitotree](https://github.com/genebygene/mitotree) release 2026.05.06 | MTree: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); Mitotree: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Both used only to compare mutations, not shown or shipped |
 | SNP name synonyms | ISOGG Y-DNA Haplogroup Tree 2016, as packaged with [yhaplo](https://github.com/23andMe/yhaplo) | used only to translate SNP names, not shown |
 | SNP names and positions | [Yleaf](https://github.com/genid/Yleaf) SNP tables (hg38), Erasmus MC | GPL-3.0; used only to translate SNP names, not shown or shipped |
 | Thesis samples (◆) | Rodrigues S. M. (2023) *Archaeogenetics and Palaeogenetics of Southeast and Eastern Europe*, PhD thesis, University of Huddersfield ([record](https://pure.hud.ac.uk/en/studentTheses/archaeogenetics-and-palaeogenetics-of-southeast-and-eastern-europ/)) | facts cited from the thesis; please cite it |
