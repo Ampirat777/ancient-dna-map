@@ -753,19 +753,23 @@ groups the map's samples with good genomes into genetic clusters by their G25
 (Global25) coordinates. It takes dates, sites, labels and haplogroups from this
 map, and each ID on it opens the sample's card here.
 
-- **Who is on it:** 23,337 ancient individuals with G25 coordinates, at least
+- **Who is on it:** 23,338 ancient individuals with G25 coordinates, at least
   25% of the G25 markers read and a sequencing depth of at least 0.25×. Where
   no G25 version states its share of markers read, a depth of at least 0.5×
   stands in for it. This applies to the G25 coordinates of Akbari et al. 2026's
   anonymised samples and to rows whose marker share the G25 sheet gives as
   unknown. Among samples with both numbers, 97% at 0.5–1× and 99%
   at 1× or more have 25% of the markers.
-  - 14,426 have a location on the map.
+  - 14,427 have a location on the map.
   - 8,911 have **no location yet**: they come from the map's table of samples
     without a location, mostly Akbari et al. 2026's anonymised individuals.
     They are clustered like everyone else, but have no point on the map and no
     location-based flags. Each is marked "no location yet", and its ID opens
     that table.
+  - One exception to the coverage rule: DEM3237, the woman of Vergina Tomb I
+    (Maniatis et al. 2025), with 22.32% of the G25 markers read and no
+    sequencing depth reported (the paper used her DNA for sexing only). Her
+    card says so.
   - The two archaic humans (Neanderthal / Denisovan) are left out, because
     every deep source is a modern human.
   - One person is one entry. Where two codes carry the same coordinates, the
@@ -806,7 +810,11 @@ map, and each ID on it opens the sample's card here.
     than 3,000 years from them, and nobody within 1,500 years of them is close.
     This often means contamination, a sample mix-up or a wrong date.
 - **Details:** each person's coverage and the exact G25 coordinates used, ready
-  to copy, with their closest G25 matches.
+  to copy, with their closest G25 matches. The matches are **published**
+  people only: Akbari et al. 2026's anonymised individuals (those with no
+  location yet, and those placed only by FamilyTreeDNA's place names) are
+  clustered like everyone else but never listed as a match, because their
+  find spots are unknown or unpublished.
 - **Next best clusters:** each person's details also name the two other tight
   clusters closest to them (clusters with every member within 7.0 of them
   first, then the smallest average distance), next to the average and furthest
@@ -825,9 +833,9 @@ map, and each ID on it opens the sample's card here.
   them to the same 20 deep sources and places each line in the tight cluster
   whose members are all within 7.0 of it, choosing the smallest average
   distance. If no cluster qualifies, it uses the cluster of the closest person.
-  The 2nd and 3rd best clusters are listed too. The closest matches and the
-  placement are computed against everyone on this page, including those with
-  no location yet. If the pasted coordinates already belong to someone on the
+  The 2nd and 3rd best clusters are listed too. The placement is computed
+  against everyone on this page, including those with no location yet; the
+  closest matches listed are published people only, as in everyone's details. If the pasted coordinates already belong to someone on the
   page, nothing is fitted; the page names the sample. Nothing is sent anywhere
   or saved. A reload or *Remove mine* clears them.
 
